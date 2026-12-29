@@ -203,11 +203,13 @@
   }
 
   /* ---------- request a bid ---------- */
-  // Brooklyn and Manhattan lead (November 22, 2026); any other borough is still welcome
+  // All five NYC boroughs (December 29, 2026)
   const HOODS = {
     Brooklyn: ['Bay Ridge', 'Bedford-Stuyvesant', 'Bensonhurst', 'Boerum Hill', 'Borough Park', 'Brooklyn Heights', 'Brownsville', 'Bushwick', 'Canarsie', 'Carroll Gardens', 'Clinton Hill', 'Coney Island', 'Crown Heights', 'Downtown Brooklyn', 'East Flatbush', 'East New York', 'Flatbush', 'Flatlands', 'Fort Greene', 'Gowanus', 'Gravesend', 'Greenpoint', 'Marine Park', 'Midwood', 'Park Slope', 'Prospect Heights', 'Prospect Lefferts Gardens', 'Red Hook', 'Sheepshead Bay', 'Sunset Park', 'Williamsburg', 'Elsewhere in Brooklyn'],
     Manhattan: ['Chelsea', 'Chinatown', 'East Harlem', 'East Village', 'Financial District', 'Gramercy', 'Greenwich Village', 'Hamilton Heights', 'Harlem', "Hell's Kitchen", 'Inwood', 'Kips Bay', 'Lower East Side', 'Midtown', 'Morningside Heights', 'Murray Hill', 'SoHo', 'Tribeca', 'Upper East Side', 'Upper West Side', 'Washington Heights', 'West Village', 'Elsewhere in Manhattan'],
-    Other: ['Queens', 'The Bronx', 'Staten Island']
+    Queens: ['Astoria', 'Bayside', 'Corona', 'Elmhurst', 'Far Rockaway', 'Flushing', 'Forest Hills', 'Jackson Heights', 'Jamaica', 'Long Island City', 'Maspeth', 'Middle Village', 'Ozone Park', 'Rego Park', 'Ridgewood', 'Sunnyside', 'Woodside', 'Elsewhere in Queens'],
+    'The Bronx': ['Baychester', 'Belmont', 'Concourse', 'Fordham', 'Hunts Point', 'Kingsbridge', 'Melrose', 'Mott Haven', 'Parkchester', 'Riverdale', 'Throgs Neck', 'Wakefield', 'Elsewhere in the Bronx'],
+    'Staten Island': ['Great Kills', 'New Dorp', 'Port Richmond', 'St. George', 'Stapleton', 'Tottenville', 'West Brighton', 'Willowbrook', 'Elsewhere in Staten Island']
   };
   function initBid() {
     const sel = $('#fHood');
