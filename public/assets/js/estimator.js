@@ -1,5 +1,5 @@
 // Boulder Builders · cost estimator module
-// A hard-cost range for a new apartment building in Brooklyn or Manhattan, from published New York cost data.
+// A hard-cost range for a new apartment building in all five NYC boroughs, from published New York cost data.
 // Figures come from ../../cost-model.json through the #bbCost block (built by site-tools/build_html.py).
 // Every figure, rule and worked example is written out for review in ESTIMATOR-REVIEW.md (client folder).
 //
@@ -8,7 +8,7 @@
 //                           x (1 + 4.5%) ^ (years from July 2026 to a construction midpoint 12 months after this month)
 //   total                 = gross square feet x each figure per square foot
 // where gross square feet = apartments x average apartment size / 0.80 (or the gross square feet the visitor enters).
-// Brooklyn and Manhattan use the same figures: the published data gives no difference between them.
+// All five boroughs use the same New York figures in this estimator.
 (function () {
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];

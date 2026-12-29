@@ -20,7 +20,7 @@
   const statusLine = p => p.status === 'completed' ? `Completed ${p.year}` : 'In construction';
   fetch('data/projects.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { if (d && d.projects) { DATA = d; P = d.projects; } }).catch(() => {});
 
-  const addrCard = (p, extra = '') => `<div class="acard ${extra}" style="--st:${p.stories}" aria-hidden="true"><span class="acard__tag">Photo to come</span><span class="acard__elev"><i></i></span><span class="acard__addr">${esc(p.address)}</span><span class="acard__hood">${esc(hood(p))}, ${esc(p.borough)}</span></div>`;
+  const addrCard = (p, extra = '') => `<div class="acard ${extra}" style="--st:${p.stories}" aria-hidden="true"><span class="acard__tag">On the record</span><span class="acard__elev"><i></i></span><span class="acard__addr">${esc(p.address)}</span><span class="acard__hood">${esc(hood(p))}, ${esc(p.borough)}</span></div>`;
 
   /* ---------------- featured carousel: drag, momentum, snap ---------------- */
   function initCarousel() {
@@ -241,7 +241,7 @@
   function gallery(p, which) {
     if (which === 'interior') return (p.interior && p.interior.length ? p.interior.map(x => ({ ...x })) : DATA.representative_interior.map(x => ({ ...x, rep: true })));
     const real = (p.exterior || []).map(x => ({ ...x, fit: true }));
-    return [...real, { card: true, caption: real.length ? 'The building on the record' : 'Photo to come · the building on the record' }];
+    return [...real, { card: true, caption: real.length ? 'The building on the record' : 'The building on the record' }];
   }
 
   function renderSet() {
